@@ -39,7 +39,7 @@ img {
 
 main p {
     text-align: justify;
-    margin: 1rem 0;
+    margin: 10px 0;
 }
 
 .tab {
@@ -50,12 +50,17 @@ main p {
 figure {
     border: 2px solid #FFFFCC;
     padding: 20px;
+    margin: 20px 0;
 }
 
 figure img {
     width: 100%;
     border: 0;
     border-radius: 0;
+}
+
+figcaption {
+    margin: 20px 0 0 0;
 }
 
 a {
@@ -67,20 +72,23 @@ a:visited {
 }
 
 #fun {
-    padding-bottom: .5rem;
+    padding: 0 0 15px 0;
     border-bottom: 2px solid #FFFFCC;
 }
 
 ul {
     text-align: left;
-    margin: .5rem 0;
+}
+
+li {
+    margin: 0 0 5px 0;
 }
 
 h3 {
-    margin: 1rem 0 0 0;
+    margin: 20px 0 0 0;
 }
 
 #learn {
     text-align: center;
-    margin: .5rem 0;
+    margin: 10px 0;
 }
