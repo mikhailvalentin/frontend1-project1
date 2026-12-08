@@ -46,6 +46,10 @@ strong {
     color: #D9B036;
 }
 
+span {
+    color:#63A6A6;
+}
+
 .tab {
     text-align: justify;
     text-indent: 40px;
