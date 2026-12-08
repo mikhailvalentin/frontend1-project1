@@ -14,7 +14,6 @@ main {
     max-width: 600px;
     margin: auto;
     padding: 15px;
-    background-color: #000000;
     color:#FFFFCC;
     text-align: center;
 }
@@ -56,6 +55,7 @@ span {
 }
 
 figure {
+    background-color: #000000;
     border: 2px solid #FFFFCC;
     padding: 20px;
 }
