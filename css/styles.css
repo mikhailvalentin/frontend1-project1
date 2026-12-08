@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: #000000;
+    background-color: #0D0D0D;
     color:#FFFFCC;
     font-family: 'Lato', sans-serif;
 }
@@ -40,6 +40,10 @@ img {
 main p {
     text-align: justify;
     margin: 1rem 0;
+}
+
+strong {
+    color: #D9B036;
 }
 
 .tab {
